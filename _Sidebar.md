@@ -1,0 +1,5 @@
+- [Главная](https://github.com/fishr-flash/claude-plugins/wiki)
+- [Индекс документации](https://github.com/fishr-flash/claude-plugins/wiki/context)
+- [Техническая документация](https://github.com/fishr-flash/claude-plugins/wiki/documentation)
+- [Словарь терминов](https://github.com/fishr-flash/claude-plugins/wiki/glossary)
+- [Repo Worker](https://github.com/fishr-flash/claude-plugins/wiki/repo-worker)
